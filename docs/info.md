@@ -9,11 +9,13 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Take input and perform 1 bit addition
+Design of 3 bit asynchronous ripple counter using D flip flop
+
 
 ## How to test
 
-Apply input via switch and observe output on LED
+Apply clock and observe output on LEDs counting in upword direction
+
 
 
 ## External hardware
